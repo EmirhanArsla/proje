@@ -1,6 +1,6 @@
 # Kelime Benzerliği (C)
 
-Kullanıcının yazdığı kelimeye en çok benzeyen kelimeyi `Words.txt` listesinden bulan bir C programı. Grup projesi olarak yazıldı, proje raporu `1.Şube-9.Grub-Proje.docx` dosyasında.
+Kullanıcının yazdığı kelimeye en çok benzeyen kelimeyi `Words.txt` listesinden bulan bir C programı. İki kişilik ekip projesi, proje raporu `1.Şube-9.Grub-Proje.docx` dosyasında.
 
 ## Nasıl çalışır
 
